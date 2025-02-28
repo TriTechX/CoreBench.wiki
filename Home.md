@@ -28,3 +28,8 @@ And start benchmarking!
 ```bash
 python3 corebench.py
 ```
+To deactivate, just run
+```bash
+deactivate
+```
+mind. blown.
