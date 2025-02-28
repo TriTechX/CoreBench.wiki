@@ -16,12 +16,15 @@ Then create the venv...
 ```bash
 python -m venv CoreBench
 ```
+Activate...
 ```bash
 source CoreBench/bin/activate
 ```
+Install the packages...
 ```bash
 pip install -r requirements.txt
 ```
+And start benchmarking!
 ```bash
 python3 corebench.py
 ```
